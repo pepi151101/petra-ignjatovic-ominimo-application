@@ -1,0 +1,6 @@
+# dataset is not part of the repo
+*.csv
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+*.pdf
